@@ -32,9 +32,6 @@ cdef class Sim():
             elif v_2 < 0:
                 will_collide = True
 
-            #if törmänneet % 10**6 == 0:
-            #    print(u_1, u_2)
-
         print()
         print(collisions)
 
